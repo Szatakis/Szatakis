@@ -1,3 +1,4 @@
+![Szatakis Banner](git_banner.png)
 # Hi, I'm Szatakis
 
 💻 Passionate programmer from Poland.
