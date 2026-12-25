@@ -1,4 +1,4 @@
-![Szatakis Banner](git_banner.png)
+<img src="git_banner.png" width="100%" height="180" style="object-fit: cover;" alt="Szatakis Banner">
 # Hi, I'm Szatakis
 
 💻 Passionate programmer from Poland.
