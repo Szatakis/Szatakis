@@ -1,4 +1,6 @@
-<img src="git_banner.png" width="100%" height="180" style="object-fit: cover;" alt="Szatakis Banner">
+<div align="center">
+  <img src="git_banner.png" width="100%" style="height: 180px; object-fit: cover;" alt="Szatakis Banner">
+</div>
 # Hi, I'm Szatakis
 
 💻 Passionate programmer from Poland.
