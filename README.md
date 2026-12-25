@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="git_banner.png" width="100%" style="height: 180px; object-fit: cover;" alt="Szatakis Banner">
+  <img src="git_banner.png" alt="Szatakis Banner">
 </div>
 # Hi, I'm Szatakis
 
